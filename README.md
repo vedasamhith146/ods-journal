@@ -78,7 +78,7 @@ All 7 test suites / 57 tests should pass.
 - RTX 4050 Laptop GPU (6 GB VRAM)
 - ODS 3.0.0 with local Qwen3.5-4B runtime
 
-**Built inside ODS Portal** with open-weight models ≤ 180B parameters.
+**Built inside ODS Portal** using the open-weight `qwen/qwen4-35b-a3b` model (35B-A3B MoE, ≤ 180B parameters) connected via ODS Remote Model (NVIDIA NIM API), and verified to run 100% locally offline in Airplane Mode on the local `Qwen3.5-4B` runtime.
 
 The journal runs comfortably on modest hardware. The local model handles journal analysis, pattern recognition, and conversational responses without cloud dependencies.
 
