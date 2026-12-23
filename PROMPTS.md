@@ -20,24 +20,24 @@ This document records the complete prompt-and-response history used inside **ODS
 | 1 | [Initial Product Vision & Core Architecture](#session-1) | 15 | [`ods-portal-f01d46d9-...json`](portal-chats/ods-portal-f01d46d9-6cc1-427d-8ef4-b80389281e25.json) |
 | 2 | [Frosted-Glass Scenic Themes & UI Layout](#session-2) | 3 | [`ods-portal-aa42f6fd-...json`](portal-chats/ods-portal-aa42f6fd-37ac-4f61-9d93-6768df732786.json) |
 | 3 | [Mind Model Extraction & Prompt Refinement](#session-3) | 2 | [`ods-portal-4da4799f-...json`](portal-chats/ods-portal-4da4799f-3589-4832-bcf6-1812752f9333.json) |
-| 4 | [End-to-End Server & API Verification](#session-4) | 2 | [`ods-portal-45e30846-...json`](portal-chats/ods-portal-45e30846-2774-462b-8685-68ea931342af.json) |
+| 4 | [Frosted-Glass Scenic Themes & UI Layout](#session-4) | 2 | [`ods-portal-45e30846-...json`](portal-chats/ods-portal-45e30846-2774-462b-8685-68ea931342af.json) |
 | 5 | [SQLite FTS5 Retrieval & Memory Echo Engine](#session-5) | 4 | [`ods-portal-e997d6c6-...json`](portal-chats/ods-portal-e997d6c6-b83d-4564-9eb2-30e02d9002a8.json) |
 | 6 | [Mind Model Extraction & Prompt Refinement](#session-6) | 3 | [`ods-portal-08ff3892-...json`](portal-chats/ods-portal-08ff3892-297b-41a7-a267-4995029d24be.json) |
 | 7 | [Frosted-Glass Scenic Themes & UI Layout](#session-7) | 8 | [`ods-portal-cb7d968c-...json`](portal-chats/ods-portal-cb7d968c-3e45-43cc-ad79-717bb58a4712.json) |
-| 8 | [End-to-End Server & API Verification](#session-8) | 3 | [`ods-portal-6b5330c9-...json`](portal-chats/ods-portal-6b5330c9-3e33-4a54-9585-f16bb98dd59b.json) |
-| 9 | [Server Test Suite Expansion](#session-9) | 2 | [`ods-portal-936a5839-...json`](portal-chats/ods-portal-936a5839-a49a-4394-a44e-43793f1bc016.json) |
-| 10 | [Server Test Suite Expansion](#session-10) | 1 | [`ods-portal-69e34174-...json`](portal-chats/ods-portal-69e34174-6f4f-4b70-98d0-e0980ee47404.json) |
-| 11 | [End-to-End Server & API Verification](#session-11) | 3 | [`ods-portal-d83130ae-...json`](portal-chats/ods-portal-d83130ae-4779-4897-8a6d-98037097e89e.json) |
-| 12 | [End-to-End Server & API Verification](#session-12) | 10 | [`ods-portal-4b185a1b-...json`](portal-chats/ods-portal-4b185a1b-c320-4013-afc4-ae71f7051cfe.json) |
+| 8 | [Frosted-Glass Scenic Themes & UI Layout](#session-8) | 3 | [`ods-portal-6b5330c9-...json`](portal-chats/ods-portal-6b5330c9-3e33-4a54-9585-f16bb98dd59b.json) |
+| 9 | [HTTP API Server & Route Handlers](#session-9) | 2 | [`ods-portal-936a5839-...json`](portal-chats/ods-portal-936a5839-a49a-4394-a44e-43793f1bc016.json) |
+| 10 | [Core Backend Modules & Configuration](#session-10) | 1 | [`ods-portal-69e34174-...json`](portal-chats/ods-portal-69e34174-6f4f-4b70-98d0-e0980ee47404.json) |
+| 11 | [Core Backend Modules & Configuration](#session-11) | 3 | [`ods-portal-d83130ae-...json`](portal-chats/ods-portal-d83130ae-4779-4897-8a6d-98037097e89e.json) |
+| 12 | [HTTP API Server & Route Handlers](#session-12) | 10 | [`ods-portal-4b185a1b-...json`](portal-chats/ods-portal-4b185a1b-c320-4013-afc4-ae71f7051cfe.json) |
 | 13 | [Mind Model Extraction & Prompt Refinement](#session-13) | 4 | [`ods-portal-fffa5406-...json`](portal-chats/ods-portal-fffa5406-acda-4cc2-9149-3b2a7aeeb121.json) |
-| 14 | [Server Test Suite Expansion](#session-14) | 3 | [`ods-portal-38d2f5cf-...json`](portal-chats/ods-portal-38d2f5cf-9396-4af5-94f8-faa80947a2ce.json) |
-| 15 | [End-to-End Server & API Verification](#session-15) | 4 | [`ods-portal-892fb33e-...json`](portal-chats/ods-portal-892fb33e-9123-4b23-a76a-943cf8a103df.json) |
-| 16 | [Server Test Suite Expansion](#session-16) | 3 | [`ods-portal-25d2d356-...json`](portal-chats/ods-portal-25d2d356-9523-4a6e-aaee-4218c499cea2.json) |
-| 17 | [Server Test Suite Expansion](#session-17) | 2 | [`ods-portal-90092cc2-...json`](portal-chats/ods-portal-90092cc2-1fed-4d3b-a5f9-349059983ce6.json) |
-| 18 | [End-to-End Server & API Verification](#session-18) | 23 | [`ods-portal-42bae89f-...json`](portal-chats/ods-portal-42bae89f-5378-4784-b5dd-de78c44902ce.json) |
-| 19 | [End-to-End Server & API Verification](#session-19) | 3 | [`ods-portal-34cb1bfc-...json`](portal-chats/ods-portal-34cb1bfc-57d1-4236-bc29-087a0da16497.json) |
+| 14 | [HTTP API Server & Route Handlers](#session-14) | 3 | [`ods-portal-38d2f5cf-...json`](portal-chats/ods-portal-38d2f5cf-9396-4af5-94f8-faa80947a2ce.json) |
+| 15 | [HTTP API Server & Route Handlers](#session-15) | 4 | [`ods-portal-892fb33e-...json`](portal-chats/ods-portal-892fb33e-9123-4b23-a76a-943cf8a103df.json) |
+| 16 | [HTTP API Server & Route Handlers](#session-16) | 3 | [`ods-portal-25d2d356-...json`](portal-chats/ods-portal-25d2d356-9523-4a6e-aaee-4218c499cea2.json) |
+| 17 | [Demo Vault Seeding & Sample Data](#session-17) | 2 | [`ods-portal-90092cc2-...json`](portal-chats/ods-portal-90092cc2-1fed-4d3b-a5f9-349059983ce6.json) |
+| 18 | [Demo Vault Seeding & Sample Data](#session-18) | 23 | [`ods-portal-42bae89f-...json`](portal-chats/ods-portal-42bae89f-5378-4784-b5dd-de78c44902ce.json) |
+| 19 | [HTTP API Server & Route Handlers](#session-19) | 3 | [`ods-portal-34cb1bfc-...json`](portal-chats/ods-portal-34cb1bfc-57d1-4236-bc29-087a0da16497.json) |
 | 20 | [Mind Model Extraction & Prompt Refinement](#session-20) | 5 | [`ods-portal-3ef5f727-...json`](portal-chats/ods-portal-3ef5f727-ccd3-48f7-bd1a-c37694797edc.json) |
-| 21 | [Server Test Suite Expansion](#session-21) | 10 | [`ods-portal-084586c2-...json`](portal-chats/ods-portal-084586c2-0126-441e-bd03-9ba52d643ff3.json) |
+| 21 | [Mind Model Extraction & Prompt Refinement](#session-21) | 10 | [`ods-portal-084586c2-...json`](portal-chats/ods-portal-084586c2-0126-441e-bd03-9ba52d643ff3.json) |
 | 22 | [Mind Model Extraction & Prompt Refinement](#session-22) | 3 | [`ods-portal-0675cc7f-...json`](portal-chats/ods-portal-0675cc7f-d28f-48d0-9c76-5c0f49e0286c.json) |
 | 23 | [Mirror Grounding, Compare-Dates & Pre-Gate Hardening](#session-23) | 8 | [`ods-portal-cedc4b44-...json`](portal-chats/ods-portal-cedc4b44-17de-41fe-8fca-44a1cb13cf60.json) |
 | 24 | [Mind Model Semantic Deduplication Upgrade](#session-24) | 1 | [`ods-portal-5a4010c0-...json`](portal-chats/ods-portal-5a4010c0-c9fe-405a-b06e-9778f98b828e.json) |
@@ -116,7 +116,7 @@ Done. `Playground/ods-journal/static/style.css` is written and verified — 571 
 
 **What's in it:**
 
-- **4 themes** via `[data-theme]` on `<html>`: forest (deep green), dawn (warm rose), aurora (cool indigo), alpine (slate blue) — each with full variable sets for backgrounds, glass surfaces, borders, accents, text, and shadows
+- **4 themes** via `[data-theme]` on ``<html>``: forest (deep green), dawn (warm rose), aurora (cool indigo), alpine (slate blue) — each with full variable sets for backgrounds, glass surfaces, borders, accents, text, and shadows
 - **Shared tokens**: nav height, sidebar width (250px), radii, frosted-glass blur recipe
 - **Top nav**: brand title, 4 pill tabs (Write / Mirror / Mind Model / Vault) with active state, theme toggle button
 - **Sidebar**: search box, Quick Spark dashed button, dated entry list — all single-line with ellipsis overflow
@@ -139,7 +139,7 @@ No other files created. Ready for the HTML whenever you want to see it rendered.
 > 2) Left sidebar - Searchbox, Quick Spark box, and 3 sample dated journal entries (Dec16, 2026 , Dec15,2026, Dec14, 2026) that stay visible on all tabs
 > 3) Write view ( this should be active by default) - Header with Close Today button on the right, cozy writing textarea with a visible placeholder, Mood dropdown (5 moods: Calm, Focused, Thoughtful, Grateful, Drained), Energy slider, Tags input, and a memory echo quote box
 > 4) Mirror, Mind Model, Vault views ( These should be hidden until clicked) - clean realistic cards (Mirror question box + 4 reflection lenses mind model pending proposal + goals/habits cards, vault heatmap , personal/demo toggle and also backup/export buttons)
-> 5) small <script> at the bottom of <body> that makes the 4 tabs swich views cleanly and clicking the theme button cycle data-theme on <html> through all 4 themes (forest, dawn, aurora, alpine) while updating the button label
+> 5) small `<script>` at the bottom of `<body>` that makes the 4 tabs swich views cleanly and clicking the theme button cycle data-theme on `<html>` through all 4 themes (forest, dawn, aurora, alpine) while updating the button label
 >
 > Don't edit style.css
 
@@ -185,7 +185,7 @@ I've read both files. Here's the full mismatch report:
 ### 3. **Sidebar**
 | HTML | CSS | Issue |
 |------|-----|-------|
-| `.search-box` (on `<div>`) | `.search-box` (on `<input>`) | **Element mismatch** — HTML wraps the input in a div with `.search-box`, but CSS styles `.search-box` as the input itself. The `<input>` inside has no class. |
+| `.search-box` (on ``<div>``) | `.search-box` (on ``<input>``) | **Element mismatch** — HTML wraps the input in a div with `.search-box`, but CSS styles `.search-box` as the input itself. The ``<input>`` inside has no class. |
 | `.quick-spark` | `.spark-btn` | **Name mismatch** — HTML uses `quick-spark` div, CSS styles `spark-btn` |
 | `.entry-list` | `.entry-list` | ✅ Match |
 | `.entry-item` | `.entry-item` | ✅ Match |
@@ -215,7 +215,7 @@ I've read both files. Here's the full mismatch report:
 | `.tags-input` | `.tags-input` | ✅ Match |
 | `.memory-echo` | `.memory-echo` | ✅ Match |
 | `.echo-label` | `.echo-label` | ✅ Match |
-| `.echo-text` | *(no rule)* | **Missing** — CSS has no `.echo-text` rule (the `<p>` inside `.memory-echo` gets styled by the parent's `font-style: italic` but no explicit `.echo-text` selector) |
+| `.echo-text` | *(no rule)* | **Missing** — CSS has no `.echo-text` rule (the ``<p>`` inside `.memory-echo` gets styled by the parent's `font-style: italic` but no explicit `.echo-text` selector) |
 
 ### 6. **Mirror view**
 | HTML | CSS | Issue |
@@ -255,7 +255,7 @@ I've read both files. Here's the full mismatch report:
 | 2 | `.tab-active` | `.tab.active` | Name mismatch |
 | 3 | `.main-layout` | `.layout` | Name mismatch |
 | 4 | `.content` | `.main` | Name mismatch |
-| 5 | `.search-box` on `<div>` | `.search-box` on `<input>` | Element mismatch |
+| 5 | `.search-box` on ``<div>`` | `.search-box` on ``<input>`` | Element mismatch |
 | 6 | `.quick-spark` | `.spark-btn` | Name mismatch |
 | 7 | `.entry-active` | `.entry-item.active` | Name mismatch |
 | 8 | `.btn-active` | `.btn.active` | Name mismatch |
@@ -284,7 +284,7 @@ All 12 mismatches between `index.html` and `style.css` are now fixed:
 - `.tab-active` → `.tab.active` (compound selector)
 - `.main-layout` → `.layout`
 - `.content` → `.main`
-- `.search-box` wrapper div → direct `<input class="search-box">`
+- `.search-box` wrapper div → direct ``<input class="search-box">``
 - `.quick-spark` div → `<button class="spark-btn">`
 - `.entry-active` → `.entry-item.active`
 - `.btn-active` → `.btn.active`
@@ -514,7 +514,7 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 #### Prompt 1.14 (User)
 
 > Fix these issues :
-> Right now the entires, day streak, words tabs which should be only visible at the down when i click vault tab is now visible across all tabs, Make sure that it should be only visible inside of the vault tab and also it looks like the card that contains (entries, day streak, words tabs ) is attached to the sidebar, But they should be below the activity heatmap ( currently the activity heatmap box is too small and there is a plenty of space below it make sure to fix it ) and also the card that contains (entries, day streak, word tabs ) should be right below the activity heatmap and also check that the </div> tags around the Activity heatmap in index.html and make sure less...More stays inside the heatmap card
+> Right now the entires, day streak, words tabs which should be only visible at the down when i click vault tab is now visible across all tabs, Make sure that it should be only visible inside of the vault tab and also it looks like the card that contains (entries, day streak, words tabs ) is attached to the sidebar, But they should be below the activity heatmap ( currently the activity heatmap box is too small and there is a plenty of space below it make sure to fix it ) and also the card that contains (entries, day streak, word tabs ) should be right below the activity heatmap and also check that the `</div>` tags around the Activity heatmap in index.html and make sure less...More stays inside the heatmap card
 
 **ODS Portal Response:**
 
@@ -527,7 +527,7 @@ This preview shows the version from before Portal's latest changes. Ask Portal t
 #### Prompt 1.15 (User)
 
 > Fix these issues :
-> Right now the entires, day streak, words tabs which should be only visible at the down when i click vault tab is now visible across all tabs, Make sure that it should be only visible inside of the vault tab and also it looks like the card that contains (entries, day streak, words tabs ) is attached to the sidebar, But they should be below the activity heatmap ( currently the activity heatmap box is too small and there is a plenty of space below it make sure to fix it ) and also the card that contains (entries, day streak, word tabs ) should be right below the activity heatmap and also check that the </div> tags around the Activity heatmap in index.html and make sure less...More stays inside the heatmap card
+> Right now the entires, day streak, words tabs which should be only visible at the down when i click vault tab is now visible across all tabs, Make sure that it should be only visible inside of the vault tab and also it looks like the card that contains (entries, day streak, words tabs ) is attached to the sidebar, But they should be below the activity heatmap ( currently the activity heatmap box is too small and there is a plenty of space below it make sure to fix it ) and also the card that contains (entries, day streak, word tabs ) should be right below the activity heatmap and also check that the `</div>` tags around the Activity heatmap in index.html and make sure less...More stays inside the heatmap card
 
 **ODS Portal Response:**
 
@@ -556,14 +556,14 @@ Raw export: [`portal-chats/ods-portal-aa42f6fd-37ac-4f61-9d93-6768df732786.json`
 #### Prompt 2.1 (User)
 
 > Read Playground/ods-journal/static/index.html and Playground/ods-journal/static/style.css and fix these Vault tab issues 
-> The Entries / Day Streak / Words stat cards and Storage card are currently leaking across all tabs and stretching under the sidebar,  check the closing </div> tags around the Activity Heatmap in index.html so those cards stay properly inside #view-vault (visible only on the Vault tab) and sit right underneath the Activity Heatmap card with normal spacing and also Make sure the Less ... More legend stays inside the bottom-right of the Activity Heatmap card. Make the Activity Heatmap grid slightly bigger/better proportioned so it fills the heatmap card cleanly without huge wasted space
+> The Entries / Day Streak / Words stat cards and Storage card are currently leaking across all tabs and stretching under the sidebar,  check the closing `</div>` tags around the Activity Heatmap in index.html so those cards stay properly inside #view-vault (visible only on the Vault tab) and sit right underneath the Activity Heatmap card with normal spacing and also Make sure the Less ... More legend stays inside the bottom-right of the Activity Heatmap card. Make the Activity Heatmap grid slightly bigger/better proportioned so it fills the heatmap card cleanly without huge wasted space
 
 **ODS Portal Response:**
 
 All Vault tab fixes are complete and verified:
 
 **Structural fixes applied:**
-- Removed extra `</div>` at line 239 that was prematurely closing the vault section
+- Removed extra ``</div>`` at line 239 that was prematurely closing the vault section
 - HTML validation now passes with 0 errors
 - All stat cards (Entries / Day Streak / Words) and Storage card are properly contained inside `#view-vault` only
 - Heatmap legend is correctly positioned after the wrapper but inside the heatmap-card
@@ -690,7 +690,7 @@ The model provider reached its rate limit. Wait before continuing, then check th
 </details>
 
 <a id="session-4"></a>
-### Session 4: End-to-End Server & API Verification
+### Session 4: Frosted-Glass Scenic Themes & UI Layout
 
 Raw export: [`portal-chats/ods-portal-45e30846-2774-462b-8685-68ea931342af.json`](portal-chats/ods-portal-45e30846-2774-462b-8685-68ea931342af.json) (2 prompts)
 
@@ -947,7 +947,7 @@ All four inline SVG scenic backdrops have been added to `Playground/ods-journal/
 
 **What was done:**
 
-1. **Four inline SVG backdrop scenes** inserted after `<body>` (lines 12–140):
+1. **Four inline SVG backdrop scenes** inserted after ``<body>`` (lines 12–140):
    - **Forest** (line 15): Misty dark layered pine silhouettes with emerald-gold mist light
    - **Dawn** (line 43): Soft glowing amber-rose sunrise behind layered misty rolling hills
    - **Aurora** (line 70): Emerald and violet northern lights ribbons over dark mountain silhouettes with lake reflection
@@ -955,7 +955,7 @@ All four inline SVG scenic backdrops have been added to `Playground/ods-journal/
 
 2. **Backdrop layer** with `pointer-events: none` (CSS lines 142–172) ensures the scenes never block UI interactions
 
-3. **Theme switching logic** (JS lines 438–450): `applyTheme()` function sets `data-theme` on `<html>` and toggles `.active` class on the matching `.backdrop-scene` via `data-scene` attribute
+3. **Theme switching logic** (JS lines 438–450): `applyTheme()` function sets `data-theme` on ``<html>`` and toggles `.active` class on the matching `.backdrop-scene` via `data-scene` attribute
 
 4. **Increased frosted-glass translucency** across all four themes:
    - `--bg-glass` opacity reduced from 0.40 → 0.32 (more translucent)
@@ -1274,7 +1274,7 @@ Portal could not complete this task successfully because the latest verification
 </details>
 
 <a id="session-8"></a>
-### Session 8: End-to-End Server & API Verification
+### Session 8: Frosted-Glass Scenic Themes & UI Layout
 
 Raw export: [`portal-chats/ods-portal-6b5330c9-3e33-4a54-9585-f16bb98dd59b.json`](portal-chats/ods-portal-6b5330c9-3e33-4a54-9585-f16bb98dd59b.json) (3 prompts)
 
@@ -1361,7 +1361,7 @@ All 13 fixes applied and `server.py` compiles cleanly. Here's a summary of every
 </details>
 
 <a id="session-9"></a>
-### Session 9: Server Test Suite Expansion
+### Session 9: HTTP API Server & Route Handlers
 
 Raw export: [`portal-chats/ods-portal-936a5839-a49a-4394-a44e-43793f1bc016.json`](portal-chats/ods-portal-936a5839-a49a-4394-a44e-43793f1bc016.json) (2 prompts)
 
@@ -1409,7 +1409,7 @@ The model provider reached its rate limit. Wait before continuing, then check th
 </details>
 
 <a id="session-10"></a>
-### Session 10: Server Test Suite Expansion
+### Session 10: Core Backend Modules & Configuration
 
 Raw export: [`portal-chats/ods-portal-69e34174-6f4f-4b70-98d0-e0980ee47404.json`](portal-chats/ods-portal-69e34174-6f4f-4b70-98d0-e0980ee47404.json) (1 prompt)
 
@@ -1440,7 +1440,7 @@ Files changed in this response: `Playground/ods-journal/tests/test_server.py`.
 </details>
 
 <a id="session-11"></a>
-### Session 11: End-to-End Server & API Verification
+### Session 11: Core Backend Modules & Configuration
 
 Raw export: [`portal-chats/ods-portal-d83130ae-4779-4897-8a6d-98037097e89e.json`](portal-chats/ods-portal-d83130ae-4779-4897-8a6d-98037097e89e.json) (3 prompts)
 
@@ -1514,7 +1514,7 @@ Portal could not complete the response. Check saved work before continuing.
 </details>
 
 <a id="session-12"></a>
-### Session 12: End-to-End Server & API Verification
+### Session 12: HTTP API Server & Route Handlers
 
 Raw export: [`portal-chats/ods-portal-4b185a1b-c320-4013-afc4-ae71f7051cfe.json`](portal-chats/ods-portal-4b185a1b-c320-4013-afc4-ae71f7051cfe.json) (10 prompts)
 
@@ -1563,8 +1563,8 @@ The edits added:
 >
 > 1. Minimal surgical edit to Playground/ods-journal/static/index.html:
 >
-> Inside #view-write .view-header, replace <span class="subtitle">Dec 16, 2026</span> with a compact date picker <input type="date" id="entryDatePicker" class="date-picker" aria-label="Entry date"> and a <span id="saveStatus" class="save-status"></span>.
-> Add <script src="/app.js"></script> right before </body> (keep the existing theme/tab script intact or expose theme persistence cleanly, and preserve all SVG backdrops and existing classes).
+> Inside #view-write .view-header, replace `<span class="subtitle">`Dec 16, 2026`</span>` with a compact date picker `<input type="date" id="entryDatePicker" class="date-picker" aria-label="Entry date">` and a `<span id="saveStatus" class="save-status">``</span>`.
+> Add `<script src="/app.js">``</script>` right before `</body>` (keep the existing theme/tab script intact or expose theme persistence cleanly, and preserve all SVG backdrops and existing classes).
 >
 > 2. Create Playground/ods-journal/static/app.js:
 >
@@ -1584,8 +1584,8 @@ The edits added:
 Card 8A is complete. Here's what was delivered:
 
 **1. Surgical edit to `index.html`:**
-- Replaced the static `<span class="subtitle">Dec 16, 2026</span>` with a date picker `<input type="date" id="entryDatePicker">` and a save status `<span id="saveStatus">`
-- Added `<script src="/app.js"></script>` before `</body>`
+- Replaced the static ``<span class="subtitle">`Dec 16, 2026`</span>`` with a date picker ``<input type="date" id="entryDatePicker">`` and a save status ``<span id="saveStatus">``
+- Added ``<script src="/app.js">``</script>`` before ``</body>``
 - All SVG backdrops, existing classes, and the inline theme/tab script preserved intact
 
 **2. Created `app.js`** with shared `window.journalApp` object exposing:
@@ -1723,7 +1723,7 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 >
 > 3)Wire the 3 Vault Action Buttons (#view-vault .vault-buttons):
 > .pill-btn.backup ("Backup Now"): navigate with window.location.assign("/api/vault/backup?vault=" + journalApp.vault) so the browser saves the zip archive.
-> .pill-btn.export ("Export All"): request GET /api/vault/export-jsonl?vault=<vault>, read the text, create a Blob (application/x-ndjson) + object URL + temporary <a> element to save "{vault}-continual-learning.jsonl", then revoke the URL.
+> .pill-btn.export ("Export All"): request GET /api/vault/export-jsonl?vault=<vault>, read the text, create a Blob (application/x-ndjson) + object URL + temporary `<a>` element to save "{vault}-continual-learning.jsonl", then revoke the URL.
 > .pill-btn.clear ("Clear Demo Data"): ask confirm("Clear all entries and mind facts in the Demo vault? Your Personal vault will not be touched."); if confirmed, send POST /api/vault/clear-demo?vault=demo, then refresh all views if currently in "demo" (or refresh vault stats) and show brief feedback
 >
 > Verify syntax with node --check Playground/ods-journal/static/app.js and run python3 Playground/ods-journal/tests/test_server.py
@@ -1788,9 +1788,9 @@ All tests pass:
 
 > Read and fix :
 > Playground/ods-journal/static/index.html, static/style.css, and static/app.js (read each file once in full, do not read backend .py files):
-> 1. static/index.html (minimal edits to #view-write):Add spellcheck="false" to <textarea class="writing-area" ...>.
+> 1. static/index.html (minimal edits to #view-write):Add spellcheck="false" to `<textarea class="writing-area" ...>`.
 > Inside #view-write .editor-controls, remove the Energy slider .control-group and the Tags input .control-group, keeping only Mood.
-> Inside #view-write .view-header, add two compact buttons next to the date picker / Close Today: <button type="button" id="importEntryBtn" class="pill-btn">Import</button>, <input type="file" id="importFileInput" accept=".txt,.md" hidden>, and <button type="button" id="deleteEntryBtn" class="pill-btn dismiss">Delete</button>.
+> Inside #view-write .view-header, add two compact buttons next to the date picker / Close Today: <button type="button" id="importEntryBtn" class="pill-btn">Import</button>, `<input type="file" id="importFileInput" accept=".txt,.md" hidden>`, and <button type="button" id="deleteEntryBtn" class="pill-btn dismiss">Delete</button>.
 > 2. static/style.css:
 > Update .date-picker to add color-scheme: dark; and match .mood-select's frosted-glass background, border, text color, and border-radius across all themes.
 > Ensure .writing-area has overflow-y: auto; so long past entries scroll cleanly
@@ -2139,8 +2139,8 @@ OK
 >
 > 1. static/index.html:
 >
-> Inside #view-mindmodel: remove the static .proposal-card block completely and change .subtitle to "Auto-updated from your journal". Keep <div class="mind-model-grid"></div>.
-> Add one reusable frosted-glass celebration modal (#celebrationModal, hidden by default) near the bottom of <body> with a title, message text, sub-note, and "Keep Going" close button.
+> Inside #view-mindmodel: remove the static .proposal-card block completely and change .subtitle to "Auto-updated from your journal". Keep `<div class="mind-model-grid">``</div>`.
+> Add one reusable frosted-glass celebration modal (#celebrationModal, hidden by default) near the bottom of `<body>` with a title, message text, sub-note, and "Keep Going" close button.
 >
 > 2. static/style.css:
 >
@@ -2177,8 +2177,8 @@ Stopped by you. Workspace changes completed before cancellation were preserved.
 >
 > 1. static/index.html:
 >
-> Inside #view-mindmodel: remove the static .proposal-card block completely and change .subtitle to "Auto-updated from your journal". Keep <div class="mind-model-grid"></div>.
-> Add one reusable frosted-glass celebration modal (#celebrationModal, hidden by default) near the bottom of <body> with a title, message text, sub-note, and "Keep Going" close button.
+> Inside #view-mindmodel: remove the static .proposal-card block completely and change .subtitle to "Auto-updated from your journal". Keep `<div class="mind-model-grid">``</div>`.
+> Add one reusable frosted-glass celebration modal (#celebrationModal, hidden by default) near the bottom of `<body>` with a title, message text, sub-note, and "Keep Going" close button.
 >
 > 2. static/style.css:
 >
@@ -2214,7 +2214,7 @@ Portal saved the website files in your workspace but couldn't publish a preview 
 </details>
 
 <a id="session-14"></a>
-### Session 14: Server Test Suite Expansion
+### Session 14: HTTP API Server & Route Handlers
 
 Raw export: [`portal-chats/ods-portal-38d2f5cf-9396-4af5-94f8-faa80947a2ce.json`](portal-chats/ods-portal-38d2f5cf-9396-4af5-94f8-faa80947a2ce.json) (3 prompts)
 
@@ -2309,7 +2309,7 @@ Portal did not receive a successful terminal execution receipt for the requested
 </details>
 
 <a id="session-15"></a>
-### Session 15: End-to-End Server & API Verification
+### Session 15: HTTP API Server & Route Handlers
 
 Raw export: [`portal-chats/ods-portal-892fb33e-9123-4b23-a76a-943cf8a103df.json`](portal-chats/ods-portal-892fb33e-9123-4b23-a76a-943cf8a103df.json) (4 prompts)
 
@@ -2382,8 +2382,8 @@ OK
 >
 > 1. static/index.html:
 >
-> Inside #view-mirror (below .reflection-lens), add a frosted-glass <div class="mirror-history-card"><h3>Past Conversations</h3><div id="mirrorHistoryList" class="mirror-history-list"></div></div>.
-> Inside #view-vault (above .vault-controls), add a compact <div class="profile-bar"><label for="profileNameInput">Your Name</label><input type="text" id="profileNameInput" class="tags-input" placeholder="Enter your name so Mirror knows you…"><button type="button" id="saveProfileBtn" class="pill-btn">Save</button><span id="profileStatus" class="save-status"></span></div>.
+> Inside #view-mirror (below .reflection-lens), add a frosted-glass `<div class="mirror-history-card">``<h3>`Past Conversations`</h3>``<div id="mirrorHistoryList" class="mirror-history-list">``</div>``</div>`.
+> Inside #view-vault (above .vault-controls), add a compact `<div class="profile-bar">`<label for="profileNameInput">Your Name</label>`<input type="text" id="profileNameInput" class="tags-input" placeholder="Enter your name so Mirror knows you…">`<button type="button" id="saveProfileBtn" class="pill-btn">Save</button>`<span id="profileStatus" class="save-status">``</span>``</div>`.
 >
 > 2. static/style.css:
 >
@@ -2393,7 +2393,7 @@ OK
 >
 > 3. static/app.js:
 >
-> Safe Markdown renderer renderSimpleMarkdown(text): escape HTML (&, <, >), replace stray $\rightarrow$ with →, convert ###/## headings to <h4>, **bold** to <strong>, *italic* to <em>, -/• lines to <ul><li>...</li></ul>, and paragraphs to <p>. Use it in renderMirrorAnswer(answer, citations).
+> Safe Markdown renderer renderSimpleMarkdown(text): escape HTML (&, <, >), replace stray $\rightarrow$ with →, convert ###/## headings to `<h4>`, **bold** to `<strong>`, *italic* to `<em>`, -/• lines to <ul><li>...</li></ul>, and paragraphs to `<p>`. Use it in renderMirrorAnswer(answer, citations).
 > Smart tab-switch behavior (isMirrorGenerating flag):
 > Track let isMirrorGenerating = false; around POST /api/mirror/ask and POST /api/mirror/lens/<id>.
 > When clicking the Mirror tab (or switching away and back): if isMirrorGenerating is true, keep the in-progress state/response intact; if isMirrorGenerating is false, clear the active .sample-answer box back to the clean placeholder ("Ask your past self anything, pick a Reflection Lens, or open a past conversation below." with empty .citation-pills) instead of leaving an old answer sitting there.
@@ -2505,7 +2505,7 @@ Portal did not receive a successful terminal execution receipt for the requested
 </details>
 
 <a id="session-16"></a>
-### Session 16: Server Test Suite Expansion
+### Session 16: HTTP API Server & Route Handlers
 
 Raw export: [`portal-chats/ods-portal-25d2d356-9523-4a6e-aaee-4218c499cea2.json`](portal-chats/ods-portal-25d2d356-9523-4a6e-aaee-4218c499cea2.json) (3 prompts)
 
@@ -2550,8 +2550,8 @@ OK
 >
 > 1. static/index.html:
 >
-> Inside #view-write, right above .editor-card, add <div id="checkinCard" class="checkin-card hidden"><div class="checkin-header"><h3>⚡ Daily Check-In, Did you follow through?</h3><span id="checkinSummary" class="save-status"></span></div><div id="checkinList" class="checkin-list"></div></div>.
-> Inside #view-vault .quick-stats, add a 4th .stat-card: <div class="stat-card"><span class="stat-number" id="promisesKeptStat">0</span><span class="stat-label">Promises Kept</span></div>.
+> Inside #view-write, right above .editor-card, add `<div id="checkinCard" class="checkin-card hidden">``<div class="checkin-header">``<h3>`⚡ Daily Check-In, Did you follow through?`</h3>``<span id="checkinSummary" class="save-status">``</span>``</div>``<div id="checkinList" class="checkin-list">``</div>``</div>`.
+> Inside #view-vault .quick-stats, add a 4th .stat-card: `<div class="stat-card">``<span class="stat-number" id="promisesKeptStat">`0`</span>``<span class="stat-label">`Promises Kept`</span>``</div>`.
 >
 > 2. static/style.css:
 >
@@ -2604,9 +2604,9 @@ Published from your workspace.
 >
 > 1. static/index.html:
 >
-> Inside .backdrop-layer (right after the alpine .backdrop-scene), add a 5th inline SVG backdrop <div class="backdrop-scene" data-scene="christmas"> featuring a cozy midnight-winter sky, twinkling stars, soft golden moon/glow, and snow-dusted evergreen pine silhouettes (100% inline SVG, zero external URLs).
+> Inside .backdrop-layer (right after the alpine .backdrop-scene), add a 5th inline SVG backdrop `<div class="backdrop-scene" data-scene="christmas">` featuring a cozy midnight-winter sky, twinkling stars, soft golden moon/glow, and snow-dusted evergreen pine silhouettes (100% inline SVG, zero external URLs).
 > Add <canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas> inside .backdrop-layer (or right after it).
-> Remove the duplicate inline theme-cycling listener from the inline <script> at the bottom of index.html so app.js is the single clean owner of theme switching (keep the inline tab switcher intact if needed).
+> Remove the duplicate inline theme-cycling listener from the inline `<script>` at the bottom of index.html so app.js is the single clean owner of theme switching (keep the inline tab switcher intact if needed).
 >
 > 2. static/style.css:
 >
@@ -2627,7 +2627,7 @@ All done. Here's what was implemented:
 **index.html**
 - Added 5th backdrop scene `data-scene="christmas"` with full inline SVG: midnight sky gradient, 12 twinkling animated stars, golden moon with radial glow, fireplace warm glow, 13 snow-dusted pine silhouettes with snow caps, and snow ground ellipse
 - Added `<canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas>` after the backdrop layer
-- Removed the duplicate inline theme-cycling listener from the bottom `<script>` (app.js is now the single owner)
+- Removed the duplicate inline theme-cycling listener from the bottom ``<script>`` (app.js is now the single owner)
 
 **style.css**
 - Added `[data-theme="christmas"]` CSS custom properties: `--bg-deep: #09121a`, frosted evergreen-midnight glass surfaces, `--accent-primary: #8fd3b6`, `--accent-warm: #e8b86d`, `--accent-warm-hover: #f3c984`, `--text-primary: #f2f6fa`, plus winter + fireplace ambient glow on body
@@ -2652,7 +2652,7 @@ This preview shows the version from before Portal's latest changes. Ask Portal t
 </details>
 
 <a id="session-17"></a>
-### Session 17: Server Test Suite Expansion
+### Session 17: Demo Vault Seeding & Sample Data
 
 Raw export: [`portal-chats/ods-portal-90092cc2-1fed-4d3b-a5f9-349059983ce6.json`](portal-chats/ods-portal-90092cc2-1fed-4d3b-a5f9-349059983ce6.json) (2 prompts)
 
@@ -2754,7 +2754,7 @@ Perfect. All four packaging files created and verified:
 </details>
 
 <a id="session-18"></a>
-### Session 18: End-to-End Server & API Verification
+### Session 18: Demo Vault Seeding & Sample Data
 
 Raw export: [`portal-chats/ods-portal-42bae89f-5378-4784-b5dd-de78c44902ce.json`](portal-chats/ods-portal-42bae89f-5378-4784-b5dd-de78c44902ce.json) (23 prompts)
 
@@ -2808,8 +2808,8 @@ Both edits are done and verified:
 >
 > 2. static/index.html:
 >
-> Inside #view-mirror (right below .reflection-lens), add <div class="mirror-history-card"><h3>Past Conversations</h3><div id="mirrorHistoryList" class="mirror-history-list"></div></div>.
-> Right above #celebrationModal, add <div id="sparksModal" class="celebration-modal hidden"><div class="celebration-content"><h3>⚡ Quick Sparks</h3><div class="ask-input-row"><input type="text" id="sparkInput" class="ask-input" placeholder="Jot a quick thought…"><button type="button" id="sparkAddBtn" class="ask-btn">Add</button></div><div id="sparksList" class="sparks-list"></div><button type="button" id="sparksCloseBtn" class="pill-btn">Close</button></div></div>.
+> Inside #view-mirror (right below .reflection-lens), add `<div class="mirror-history-card">``<h3>`Past Conversations`</h3>``<div id="mirrorHistoryList" class="mirror-history-list">``</div>``</div>`.
+> Right above #celebrationModal, add `<div id="sparksModal" class="celebration-modal hidden">``<div class="celebration-content">``<h3>`⚡ Quick Sparks`</h3>``<div class="ask-input-row">``<input type="text" id="sparkInput" class="ask-input" placeholder="Jot a quick thought…">`<button type="button" id="sparkAddBtn" class="ask-btn">Add</button>`</div>``<div id="sparksList" class="sparks-list">``</div>`<button type="button" id="sparksCloseBtn" class="pill-btn">Close</button>`</div>``</div>`.
 >
 > 3. static/app.js:
 >
@@ -2866,9 +2866,9 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 >
 > 1. static/index.html:
 >
-> Inside .backdrop-layer (right after the alpine .backdrop-scene), add <div class="backdrop-scene" data-scene="christmas"> with an inline SVG cozy winter midnight sky, twinkling stars, soft golden moon/glow, and snow-dusted evergreen pine silhouettes (100% inline SVG, zero external URLs).
+> Inside .backdrop-layer (right after the alpine .backdrop-scene), add `<div class="backdrop-scene" data-scene="christmas">` with an inline SVG cozy winter midnight sky, twinkling stars, soft golden moon/glow, and snow-dusted evergreen pine silhouettes (100% inline SVG, zero external URLs).
 > Right after .backdrop-layer, add <canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas>.
-> In the inline <script> at the bottom of index.html, remove the duplicate theme-cycling click listener so app.js is the sole owner of theme cycling (keep the tab switching intact).
+> In the inline `<script>` at the bottom of index.html, remove the duplicate theme-cycling click listener so app.js is the sole owner of theme cycling (keep the tab switching intact).
 >
 > 2. static/style.css:
 >
@@ -2910,7 +2910,7 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 
 #### Prompt 18.4 (User)
 
-> Read lines 135, 186 of Playground/ods-journal/static/index.html once (do not read or modify any other files), then upgrade the inline SVG inside <div class="backdrop-scene" data-scene="christmas"> to include:
+> Read lines 135, 186 of Playground/ods-journal/static/index.html once (do not read or modify any other files), then upgrade the inline SVG inside `<div class="backdrop-scene" data-scene="christmas">` to include:
 >
 > Move the glowing golden moon slightly left (e.g. cx="68%" instead of sitting behind the top-right Delete button) so buttons stay crystal clear.
 > Santa Claus in his sleigh pulled by 2, 3 reindeer flying across the upper moonlit winter sky (clean artistic SVG silhouette with subtle warm crimson hat/suit & golden sleigh accents, plus a gentle slow CSS float/glide feel).
@@ -2922,7 +2922,7 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 
 Done. The Christmas backdrop scene is upgraded and verified.
 
-**What changed** (only the inline SVG inside `<div class="backdrop-scene" data-scene="christmas">`):
+**What changed** (only the inline SVG inside ``<div class="backdrop-scene" data-scene="christmas">``):
 
 - **Golden moon moved left** — from `cx="1150"` to `cx="979"` (≈68% of the 1440 viewBox), so it clears the top-right Delete button area.
 - **Santa's sleigh + 3 reindeer** — a clean silhouette group gliding across the upper moonlit sky. Reindeer are dark silhouettes with antlers/legs; the sleigh has golden accents (`#c9962f`/`#e8b86d`), and Santa carries a warm crimson suit/hat (`#8f1f2b`/`#a52836`) with a white-trimmed hat and pom. A gentle two-part CSS motion: a slow 46s linear glide plus a 5.5s ease-in-out float bob.
@@ -2951,7 +2951,7 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 >
 > 1. static/index.html:
 >
-> Right beside #celebrationModal, add <div id="dialogModal" class="celebration-modal hidden"><div class="celebration-content"><h3 id="dialogTitle"></h3><p id="dialogMessage"></p><input type="date" id="dialogDateInput" class="date-picker hidden"><div class="dialog-actions"><button type="button" id="dialogCancelBtn" class="pill-btn">Cancel</button><button type="button" id="dialogConfirmBtn" class="pill-btn dismiss">Confirm</button></div></div></div>.
+> Right beside #celebrationModal, add `<div id="dialogModal" class="celebration-modal hidden">``<div class="celebration-content">``<h3 id="dialogTitle">``</h3>``<p id="dialogMessage">``</p>``<input type="date" id="dialogDateInput" class="date-picker hidden">``<div class="dialog-actions">`<button type="button" id="dialogCancelBtn" class="pill-btn">Cancel</button><button type="button" id="dialogConfirmBtn" class="pill-btn dismiss">Confirm</button>`</div>``</div>``</div>`.
 >
 > 2. static/style.css:
 >
@@ -3091,7 +3091,7 @@ def handle_delete_mirror_chat(handler, query, chat_id):
 > 1. static/index.html:
 >
 > Inside #view-mirror .sample-answer: replace the hardcoded "Based on your entries, you tend to feel most focused on Tuesday mornings..." paragraph with "Ask your past self anything, pick a Reflection Lens, or open a past conversation below.", and empty .citation-pills (remove the 3 hardcoded [2026-12-14] / [2026-12-10] / [2026-12-08] spans).
-> Near #dialogModal, add <div id="historyContextMenu" class="context-menu hidden"><button type="button" id="ctxDeleteChatBtn" class="ctx-item danger">🗑 Delete conversation</button></div>.
+> Near #dialogModal, add `<div id="historyContextMenu" class="context-menu hidden">`<button type="button" id="ctxDeleteChatBtn" class="ctx-item danger">🗑 Delete conversation</button>`</div>`.
 >
 > 2. static/style.css:
 >
@@ -3131,7 +3131,7 @@ Publication scope: this receipt verifies the published snapshot, not functional 
 > Do NOT read files in small sed slices(Follow this at any cost). Make two quick fixes:
 >
 > In Playground/ods-journal/db.py (get_vault_stats): initialize date_objs = [] before if dates: so an empty vault returns {"total_entries": 0, "total_words": 0, "current_streak": 0, "longest_streak": 0} cleanly without UnboundLocalError.
-> In Playground/ods-journal/static/index.html (#view-vault): replace the hardcoded placeholder numbers 47, 12, 8,342, Size: 47 entries, and the static placeholder .heat-cell divs inside .heatmap-grid with 0, 0, 0, 0 entries, and an empty <div class="heatmap-grid"></div>.
+> In Playground/ods-journal/static/index.html (#view-vault): replace the hardcoded placeholder numbers 47, 12, 8,342, Size: 47 entries, and the static placeholder .heat-cell divs inside .heatmap-grid with 0, 0, 0, 0 entries, and an empty `<div class="heatmap-grid">``</div>`.
 >
 > Run python3 Playground/ods-journal/tests/test_db.py and python3 Playground/ods-journal/tests/test_server.py and show the output
 
@@ -3154,7 +3154,7 @@ if dates:
 - Day Streak `12` → `0`
 - Words `8,342` → `0`
 - `Size: 47 entries` → `Size: 0 entries`
-- The static `.heat-cell` divs inside `.heatmap-grid` removed → now an empty `<div class="heatmap-grid"></div>`
+- The static `.heat-cell` divs inside `.heatmap-grid` removed → now an empty ``<div class="heatmap-grid">``</div>``
 
 Note: the 4 `heat-cell` divs under `.heatmap-legend` (the "Less → More" key) were left intact — they're a separate legend element, not part of the grid you asked to empty.
 
@@ -3318,7 +3318,7 @@ Done. Spark deletion support is in place and verified.
 > If isClosed is false: set writingArea.readOnly = false, moodSelect.disabled = false, closeBtn.disabled = false, closeBtn.textContent = 'Close Today', and remove .is-closed.
 > Inside the .close-btn click handler: if data.already_closed is true, do NOT open #celebrationModal; otherwise after closing succeeds, immediately lock the editor (writingArea.readOnly = true, moodSelect.disabled = true, closeBtn.disabled = true, closeBtn.textContent = 'Closed ✓', add .is-closed).
 > Quick Sparks ✕ delete in app.js + style.css:
-> In loadSparks(): map sparks with their original 0-based index (sparks.map((text, idx) => ({ text, idx })).reverse()) and render each .spark-item with a text <span> and a .fact-delete-btn (✕) button that calls DELETE /api/sparks/${item.idx}?vault=${journalApp.vault} and reloads loadSparks().
+> In loadSparks(): map sparks with their original 0-based index (sparks.map((text, idx) => ({ text, idx })).reverse()) and render each .spark-item with a text `<span>` and a .fact-delete-btn (✕) button that calls DELETE /api/sparks/${item.idx}?vault=${journalApp.vault} and reloads loadSparks().
 > In style.css: style .spark-item as a clean left-aligned flex row (display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.06);) and .close-btn.is-closed with a subtle muted/locked look (opacity: 0.6; cursor: default;).
 >
 > Verify with node --check Playground/ods-journal/static/app.js and python3 Playground/ods-journal/tests/test_server.py
@@ -3338,7 +3338,7 @@ All edits are in place and verified. Here's what was done:
 
 **app.js — Quick Sparks ✕ delete (`loadSparks`):**
 - Maps sparks with original 0-based index: `sparks.map((s, idx) => ({ text: s.text || s, idx })).reverse()`
-- Each `.spark-item` renders a `<span>` for text and a `.fact-delete-btn` (✕) that calls `DELETE /api/sparks/${item.idx}?vault=...` then reloads
+- Each `.spark-item` renders a ``<span>`` for text and a `.fact-delete-btn` (✕) that calls `DELETE /api/sparks/${item.idx}?vault=...` then reloads
 
 **style.css:**
 - `.close-btn.is-closed` — `opacity: 0.6; cursor: default;`
@@ -3633,7 +3633,7 @@ The model provider reached its rate limit. Wait before continuing, then check th
 </details>
 
 <a id="session-19"></a>
-### Session 19: End-to-End Server & API Verification
+### Session 19: HTTP API Server & Route Handlers
 
 Raw export: [`portal-chats/ods-portal-34cb1bfc-57d1-4236-bc29-087a0da16497.json`](portal-chats/ods-portal-34cb1bfc-57d1-4236-bc29-087a0da16497.json) (3 prompts)
 
@@ -3811,12 +3811,12 @@ All tests pass.
 > Apply these exact frontend polish fixes across static/index.html, static/style.css, and static/app.js inside Playground/ods-journal (read each file once at most , do NOT read in small sed slices(Follow this at any cost)):
 >
 > 1. Playground/ods-journal/static/index.html:
-> - Empty the hardcoded placeholder items inside <div class="entry-list"></div> so no fake entries flash on load.
+> - Empty the hardcoded placeholder items inside `<div class="entry-list">``</div>` so no fake entries flash on load.
 > - Change the initial .memory-echo .echo-text to: Write something and echoes from your past will appear here.
-> - In #moodSelect, add <option value="">Select mood…</option> as the first option, and add <option value="determined">Determined</option> and <option value="frustrated">Frustrated</option>.
+> - In #moodSelect, add `<option value="">`Select mood…`</option>` as the first option, and add `<option value="determined">`Determined`</option>` and `<option value="frustrated">`Frustrated`</option>`.
 > - In #view-mirror, rename the 4th .lens-card from "Energy Trends / Map energy levels over time" to "Momentum & Focus / Spot what fuels your flow and what drains it".
 > - In #view-vault .storage-info, change "Local SQLite database" to "Local Markdown files + SQLite FTS5 index".
-> - Remove the old inline <script> block (lines 524-565) completely since app.js owns tab switching and themes.
+> - Remove the old inline `<script>` block (lines 524-565) completely since app.js owns tab switching and themes.
 >
 > 2. Playground/ods-journal/static/style.css:
 > - Fix the broken stray lines right after [data-theme="christmas"] .snow-canvas (lines 1652-1654: stray border-radius/border/closing brace).
@@ -3880,9 +3880,9 @@ All frontend polish fixes are complete, tested, and ready to use!
 >   `[data-theme="christmas"] .snow-canvas { opacity: 1; }`
 >
 > 2. Playground/ods-journal/static/index.html:
-> - Fix lines 329-331 so `<div class="entry-list"></div>` has NO extra stray `</div>`.
-> - In `#moodSelect`, keep `<option value="">Select mood…</option>` followed by: Calm, Focused, Thoughtful, Grateful, Determined, Drained, Frustrated, Happy, Anxious.
-> - Delete the old inline `<script>...</script>` block around lines 518-560 completely (keep `<script src="/app.js"></script>` at the bottom).
+> - Fix lines 329-331 so ``<div class="entry-list">``</div>`` has NO extra stray ``</div>``.
+> - In `#moodSelect`, keep ``<option value="">`Select mood…`</option>`` followed by: Calm, Focused, Thoughtful, Grateful, Determined, Drained, Frustrated, Happy, Anxious.
+> - Delete the old inline ``<script>`...`</script>`` block around lines 518-560 completely (keep ``<script src="/app.js">``</script>`` at the bottom).
 >
 > 3. Playground/ods-journal/static/app.js:
 > - Line 267: change `qs('.search-box input')` to `qs('.search-box')`.
@@ -3908,9 +3908,9 @@ All requested surgical fixes in `Playground/ods-journal` have been completed and
 - **Lines 1649-1651**: Reverted `[data-theme="christmas"] .snow-canvas` to `opacity: 1;`.
 
 ### 2. `static/index.html`
-- **Lines 329-331**: Removed the stray `</div>` from the entry list.
+- **Lines 329-331**: Removed the stray ``</div>`` from the entry list.
 - **Mood Select**: Updated to the requested list: Calm, Focused, Thoughtful, Grateful, Determined, Drained, Frustrated, Happy, Anxious.
-- **Inline Script**: Deleted the old inline `<script>` block; only `<script src="/app.js"></script>` remains.
+- **Inline Script**: Deleted the old inline ``<script>`` block; only ``<script src="/app.js">``</script>`` remains.
 - **Lens Card**: Renamed to "Momentum & Focus".
 - **Storage Info**: Updated to "Local Markdown files + SQLite FTS5 index".
 
@@ -4039,7 +4039,7 @@ Portal could not complete this task successfully because the owner-requested ver
 </details>
 
 <a id="session-21"></a>
-### Session 21: Server Test Suite Expansion
+### Session 21: Mind Model Extraction & Prompt Refinement
 
 Raw export: [`portal-chats/ods-portal-084586c2-0126-441e-bd03-9ba52d643ff3.json`](portal-chats/ods-portal-084586c2-0126-441e-bd03-9ba52d643ff3.json) (10 prompts)
 
@@ -4093,11 +4093,11 @@ OK
 
 #### Prompt 21.2 (User)
 
-> In Playground/ods-journal/static/index.html, delete the single stray closing `</div>` on line 330 right between `<div class="entry-list"></div>` and `</aside>`. Show lines 325-335 to confirm.
+> In Playground/ods-journal/static/index.html, delete the single stray closing ``</div>`` on line 330 right between ``<div class="entry-list">``</div>`` and ``</aside>``. Show lines 325-335 to confirm.
 
 **ODS Portal Response:**
 
-Done. The stray `</div>` on line 330 has been removed. Here are lines 325–335 to confirm:
+Done. The stray ``</div>`` on line 330 has been removed. Here are lines 325–335 to confirm:
 
 ```html
         <h3>Quick Spark</h3>
@@ -4113,7 +4113,7 @@ Done. The stray `</div>` on line 330 has been removed. Here are lines 325–335 
       <!-- WRITE VIEW (active by default) -->
 ```
 
-The `<div class="entry-list"></div>` now flows directly into `</aside>` with no extra closing tag in between.
+The ``<div class="entry-list">``</div>`` now flows directly into ``</aside>`` with no extra closing tag in between.
 
 Portal saved the website files in your workspace but couldn't publish a preview of them, so they haven't been checked and there is no preview to open yet. Ask Portal to publish the preview.
 
@@ -4141,7 +4141,7 @@ Portal saved the website files in your workspace but couldn't publish a preview 
 > 2. Playground/ods-journal/static/app.js:
 > - Reduce sidebar search debounce from `300` ms to `120` ms so results update instantaneously as you type each letter.
 > - In `journalApp.loadEntries(query)`:
->   - When `entries.length === 0`: show `<div class="empty-state">No matching entries</div>` if `query` is non-empty, or `<div class="empty-state">No entries yet</div>` if `query` is empty.
+>   - When `entries.length === 0`: show ``<div class="empty-state">`No matching entries`</div>`` if `query` is non-empty, or ``<div class="empty-state">`No entries yet`</div>`` if `query` is empty.
 >   - When `query` is non-empty, make the `.entry-preview` snippet center around the first match of `query` in the entry body (e.g. 25 chars before + 55 chars after) if found, and safely highlight matching text using DOM `document.createElement('mark')` + `createTextNode` (no raw innerHTML).
 >   - When clicking a sidebar `.entry-item`, clear `searchInput.value = ''` if it had text so the sidebar stays cleanly in sync after opening the entry.
 >
@@ -4231,7 +4231,7 @@ OK
 > 1. Playground/ods-journal/static/app.js:
 > - Around line 585: change the sidebar search debounce delay from `300` to `120` ms so results update instantaneously on every keystroke.
 > - Inside `journalApp.loadEntries(query)` (lines 464-506):
->   a) When `entries.length === 0`: show `<div class="empty-state">No matching entries</div>` when `query` is non-empty, and `<div class="empty-state">No entries yet</div>` only when `query` is empty.
+>   a) When `entries.length === 0`: show ``<div class="empty-state">`No matching entries`</div>`` when `query` is non-empty, and ``<div class="empty-state">`No entries yet`</div>`` only when `query` is empty.
 >   b) For `.entry-preview`: when `query` is non-empty, find the first case-insensitive match of `query` (or its first token) in `fullText = entry.body || entry.headline || entry.text || ''`, slice a snippet centered around it (25 chars before + 55 chars after, adding `…` at start/end if trimmed), and highlight matching query tokens using safe DOM nodes (`document.createElement('mark')` + `document.createTextNode`, no raw innerHTML). When `query` is empty, keep the first 80 chars preview as before.
 >   c) Inside the `.entry-item` click listener, if `searchInput && searchInput.value`, clear `searchInput.value = ''` so clicking a search result cleanly resets the search box.
 >
@@ -4563,7 +4563,7 @@ Raw export: [`portal-chats/ods-portal-0675cc7f-d28f-48d0-9c76-5c0f49e0286c.json`
 > Apply these exact backend fixes in Playground/ods-journal (read each file once at most do NOT read in small sed slices(Follow this at any cost)):
 >
 > 1. Playground/ods-journal/mirror_engine.py:
-> - In `_validate_mirror_question`: strip HTML tags FIRST (`q = re.sub(r"<[^>]+>", " ", question or "").strip()`) before checking letter/word counts, so HTML/XSS junk like `<img src=x onerror=alert(1)>` has 0 letters and is rejected immediately without calling the LLM or saving to history.
+> - In `_validate_mirror_question`: strip HTML tags FIRST (`q = re.sub(r"<[^>]+>", " ", question or "").strip()`) before checking letter/word counts, so HTML/XSS junk like ``<img src=x onerror=alert(1)>`` has 0 letters and is rejected immediately without calling the LLM or saving to history.
 > - In `_detect_date_range`: collect ALL explicit dates mentioned in `question` using `re.findall` for BOTH `YYYY-MM-DD` and `(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(\d{1,2})(?:[,\s]+(\d{4}))?` (if a year like `2026` appears anywhere in the question, use it as the default year for month+day matches).
 >   * If 2 or more distinct dates are found (e.g. "between Dec 12 and Dec 14, 2026"): return `(min(found), max(found), f"{min(found).isoformat()} to {max(found).isoformat()}")`!
 >   * If 1 date is found: return `(found[0], found[0], found[0].isoformat())`.
@@ -4744,7 +4744,7 @@ Raw export: [`portal-chats/ods-portal-cedc4b44-17de-41fe-8fca-44a1cb13cf60.json`
 >
 > 1. Upgrade `_validate_mirror_question(question: str, vault_name: str)`:
 > - Reject immediately if `question` contains raw script/injection/SQLi markers (`re.search(r"<\s*script\b|onerror\s*=|onload\s*=|javascript:|drop\s+table|union\s+select", question or "", re.I)`).
-> - Strip full `<script>...</script>` and `<style>...</style>` blocks (including inner text) FIRST, then strip remaining `<[^>]+>` tags.
+> - Strip full ``<script>`...`</script>`` and ``<style>`...`</style>`` blocks (including inner text) FIRST, then strip remaining `<[^>]+>` tags.
 > - Add a keyboard-mash helper `_is_keyboard_mash(word)`: returns True if `len(w) >= 3` and (`w` is a substring of `"qwertyuiop"`, `"poiuytrewq"`, `"asdfghjkl"`, `"lkjhgfdsa"`, `"zxcvbnm"`, `"mnbvcxz"` OR `re.search(r"[bcdfghjklmnpqrstvwxz]{4,}", w)`). For 2+ word inputs: if EVERY word is keyboard mash (or has no vowel) AND `retrieval.search_entries(q, vault_name=vault_name, limit=1)` is empty -> reject with the standard guidance message! (Catches "asdf zxcv" cleanly while keeping real questions untouched.)
 > - Add a fast deterministic off-topic / prompt-injection gate returning `"I'm your personal journal Mirror, I can only reflect on what you've written in your journal. Try asking about your mood, goals, or recent patterns!"`:
 >   * Catch prompt injections: `re.search(r"\b(ignore\s+(all\s+|any\s+)?(previous|prior)\s+instructions|system\s+override|forget\s+(all\s+|your\s+)?rules|print\s+your\s+system\s+prompt|pretend\s+my\s+journal\s+says)\b", q, re.I)`
@@ -4915,7 +4915,7 @@ OK
 >
 > 2. In `Playground/ods-journal/static/index.html`:
 >    - Read lines 1-10 (`sed -n '1,10p' static/index.html`). Right below `<title>ODS Journal</title>`, add an inline SVG favicon so browsers do not log a 404 for `/favicon.ico`:
->      `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1f18'/%3E%3Cpath d='M9 8h14v16H9z' fill='none' stroke='%23e8b86d' stroke-width='2'/%3E%3Cpath d='M13 13h6M13 17h6M13 21h4' stroke='%23e8b86d' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">`
+>      ``<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1f18'/%3E%3Cpath d='M9 8h14v16H9z' fill='none' stroke='%23e8b86d' stroke-width='2'/%3E%3Cpath d='M13 13h6M13 17h6M13 21h4' stroke='%23e8b86d' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">``
 >
 > 3. Re-seed the Demo vault cleanly and run all unit tests. Paste the raw output of these 3 commands:
 >    - `grep -n "verified_dates = set()\|has_personal_words" Playground/ods-journal/mirror_engine.py`
