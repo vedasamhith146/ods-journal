@@ -43,33 +43,85 @@ All themes work completely offline. No external fonts, no CDN dependencies.
 
 ## Quick Start
 
-### Linux / macOS / WSL
+### Prerequisites
+- **ODS (Osmantic Deployment System)** running locally (`ods/current` served on `http://localhost:4000/v1`)
+- **Python 3.10+** (standard library only — **zero `pip install`**, zero `npm`, zero build step)
 
+---
+
+### Windows (PowerShell + WSL2 Ubuntu)
+
+1. **Open PowerShell and clone the repository:**
+   ```powershell
+   git clone https://github.com/vedasamhith146/ods-journal.git
+   cd ods-journal
+   ```
+
+2. **(Optional) Seed the Demo vault** with 14 sample journal entries, approved & achieved Mind Model goals, 3 Quick Sparks, and 4 sample Mirror conversations *(never touches your Personal vault)*:
+   ```powershell
+   wsl -d Ubuntu -- python3 seed_demo.py
+   ```
+
+3. **Launch the app** *(works 100% offline in Airplane Mode once ODS is running)*:
+   ```powershell
+   .\run.bat
+   ```
+   *(Or simply double-click `run.bat` in File Explorer. It automatically detects WSL Ubuntu, runs `./run.sh`, auto-loads `LITELLM_KEY` from `$HOME/ods/.env`, and falls back to native Windows Python if WSL is not installed.)*
+
+4. **Open in your browser:**
+   Go to **http://127.0.0.1:5050**
+   - To explore the seeded sample data, open the **Vault** tab and click **Demo**.
+   - Press **`Ctrl + C`** in PowerShell to stop the server cleanly.
+
+---
+
+### macOS & Linux
+
+1. **Open Terminal and clone the repository:**
+   ```bash
+   git clone https://github.com/vedasamhith146/ods-journal.git
+   cd ods-journal
+   ```
+
+2. **(Optional) Seed the Demo vault** *(never touches your Personal vault)*:
+   ```bash
+   python3 seed_demo.py
+   ```
+
+3. **Launch the app** *(works 100% offline in Airplane Mode once ODS is running)*:
+   ```bash
+   chmod +x run.sh
+   ./run.sh
+   ```
+   `run.sh` automatically loads `LITELLM_KEY` from `$HOME/ods/.env` if present and starts the local server on port `5050`.
+
+4. **Open in your browser:**
+   Go to **http://127.0.0.1:5050**
+   - To explore the seeded sample data, open the **Vault** tab and click **Demo**.
+   - Press **`Ctrl + C`** in Terminal to stop the server cleanly.
+
+---
+
+### Optional Environment Overrides
+ODS Journal connects to `http://localhost:4000/v1` using `ods/current` by default. You can point it at any local OpenAI-compatible endpoint if desired:
 ```bash
-./run.sh
+export ODS_BASE_URL="http://localhost:4000/v1"
+export ODS_MODEL="ods/current"
+export LITELLM_KEY="your-local-key"   # auto-loaded from $HOME/ods/.env by run.sh
 ```
-
-The script auto-loads `LITELLM_KEY` from `$HOME/ods/.env` if present, then starts the server on port 5050.
-
-### Windows
-
-Double-click `run.bat` to launch. The script tries WSL first (Ubuntu), then falls back to native Python.
-
-### Optional: Seed Demo Data
-
-```bash
-python3 seed_demo.py
-```
-
-Populates the demo vault with 14 realistic journal entries, approved & achieved Mind Model goals, and Quick Sparks. Never touches your personal vault.
 
 ### Run Tests
 
-```bash
-python3 -m unittest discover -s tests
-```
+- **macOS / Linux / WSL:**
+  ```bash
+  python3 -m unittest discover -s tests
+  ```
+- **Windows (PowerShell via WSL):**
+  ```powershell
+  wsl -d Ubuntu -- python3 -m unittest discover -s tests
+  ```
 
-All 7 test suites / 57 tests should pass.
+All **7 test suites / 57 tests** should pass.
 
 ## Hardware & Model Notes
 
