@@ -14,7 +14,7 @@ A calm, distraction-free writing page designed for deep focus. Track your mood w
 Your journal entries automatically feed a structured mind model with deduplicated Goals, Principles, Habits, Blockers, and Achieved Goals. The model updates continuously as you write, surfacing patterns and progress over time. When you achieve a goal, the system celebrates with continuous fireworks. Close Today instantly triggers streak milestones.
 
 ### 3. Grounded Mirror + 4 Lenses + Chat History
-Four analytical lenses examine your entries: Emotional Patterns, Behavioral Loops, Goal Alignment, and Momentum & Focus. The Grounded Mirror shows you what you've written, not what you think you wrote. Full chat history with your journal AI stays local.
+Ask natural questions about your mood, goals, habits, or any date range and get concise reflections strictly grounded in your actual entries—with clickable `[YYYY-MM-DD]` citation pills that jump straight to the source entry. Includes four Reflection Lenses (Emotional Patterns, Behavioral Loops, Goal Alignment, and Momentum & Focus) and local Past Conversations history.
 
 ### 4. Vault + Calendar Heatmap + Personal/Demo Switcher + Sovereign Exports
 Multiple vaults (Personal, Demo) with instant switching. Calendar heatmap shows writing streaks at a glance. Export your entire journal as sovereign `.zip` or `.jsonl` files—your data, your format, your control.
